@@ -1,0 +1,7 @@
+# QR Code Images Directory
+This directory will contain generated QR code images.
+
+Generated files:
+- employee_name_qr.png (format: firstname_lastname_qr.png)
+- Files are automatically created during QR generation
+- Images are typically 300x300 pixels with embedded logo

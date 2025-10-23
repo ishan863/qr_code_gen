@@ -1,0 +1,7 @@
+{
+  "theme": "dark",
+  "qr_size": 6.0,
+  "grid_layout": "3x3",
+  "logo_enabled": true,
+  "default_format": "professional"
+}

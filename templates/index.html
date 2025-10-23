@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Employee QR Generator</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 2rem; }
+      .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+      .card { border: 1px solid #ddd; padding: 0.5rem; text-align:center }
+      img { max-width:100%; height:auto }
+    </style>
+  </head>
+  <body>
+    <h1>Employee QR Generator</h1>
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        <ul>
+        {% for msg in messages %}
+          <li>{{ msg }}</li>
+        {% endfor %}
+        </ul>
+      {% endif %}
+    {% endwith %}
+
+    <form action="/upload" method="post" enctype="multipart/form-data">
+      <input type="file" name="file" accept=".xlsx,.xls">
+      <button type="submit">Upload & Generate</button>
+    </form>
+
+    <p>
+      {% if pdf_exists %}
+        <a href="/download_pdf">Download PDF</a>
+      {% endif %}
+    </p>
+
+    <h2>Preview QRs</h2>
+    <div class="grid">
+      {% for q in qrs %}
+        <div class="card">
+          <img src="/qrcodes/{{ q }}" alt="{{ q }}">
+          <div>{{ q }}</div>
+        </div>
+      {% endfor %}
+    </div>
+  </body>
+  </html>

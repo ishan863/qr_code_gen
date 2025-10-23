@@ -1,0 +1,7 @@
+# PDF Output Directory
+This directory will contain generated PDF files.
+
+Generated files:
+- Division_QR_Codes.pdf (main batch PDF)
+- Custom batch PDFs from search operations
+- Print-ready PDFs for individual employees

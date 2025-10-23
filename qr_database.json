@@ -1,0 +1,159 @@
+{
+  "total_generated": 18,
+  "last_generation": "2025-10-23T22:34:16.475187",
+  "employees": {
+    "ASHISH KUMAR NAIK": {
+      "company": "Sandha Global IT",
+      "designation": "ALL PSS SUPERVISOR",
+      "phone": "7894984431",
+      "blood_group": "O+VE",
+      "address": "PANDERMAL,DEULI,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "MUKESH CHANDRA SAHU": {
+      "company": "Sandha Global IT",
+      "designation": "PSS OPERATOR",
+      "phone": "7978756476",
+      "blood_group": "A+VE",
+      "address": "LAIKERA,JHARSUGUDA",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "DEEPAK KUMAR NAIK": {
+      "company": "Sandha Global IT",
+      "designation": "PSS OPERATOR",
+      "phone": "9348363064",
+      "blood_group": "O+VE",
+      "address": "BRAHMANIPALI,LANKAHUDA,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "ASHISH NETI": {
+      "company": "Sandha Global IT",
+      "designation": "PSS OPERATOR",
+      "phone": "8249509863",
+      "blood_group": "A+VE",
+      "address": "BHEDABAHAL,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "NEPAL THAKUR": {
+      "company": "Sandha Global IT",
+      "designation": "HELPER",
+      "phone": "9861281083",
+      "blood_group": "O+VE",
+      "address": "MAJHAPADA,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "DINESH MAJHI": {
+      "company": "Sandha Global IT",
+      "designation": "HELPER",
+      "phone": "9827139652",
+      "blood_group": "O+VE",
+      "address": "BHEDABAHAL,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "KUMUD SAHOO": {
+      "company": "Sandha Global IT",
+      "designation": "HELPER",
+      "phone": "8328895508",
+      "blood_group": "O+VE",
+      "address": "RANGADHIPA,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "PRABIN KUMAR MAJHI": {
+      "company": "Sandha Global IT",
+      "designation": "PSS OPERATOR",
+      "phone": "7008593671",
+      "blood_group": "AB+VE",
+      "address": "DENGIBHADI,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "LELIN KISHAN": {
+      "company": "Sandha Global IT",
+      "designation": "PSS OPERATOR",
+      "phone": "6372177071",
+      "blood_group": "AB+VE",
+      "address": "GHANTIBUD,LAHANDABUD,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "SURAJ NAIK": {
+      "company": "Sandha Global IT",
+      "designation": "PSS OPERATOR",
+      "phone": "7008394605",
+      "blood_group": "A+VE",
+      "address": "AMASRANGA,MAJHAPADA,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "ROSHAN KUMAR SA": {
+      "company": "Sandha Global IT",
+      "designation": "PSS OPERATOR",
+      "phone": "7008196178",
+      "blood_group": "O+VE",
+      "address": "AMASRANGA,MAJHAPADA,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "ARUN SA": {
+      "company": "Sandha Global IT",
+      "designation": "PSS OPERATOR",
+      "phone": "8249901276",
+      "blood_group": "AB+VE",
+      "address": "AMASRANGA,MAJHAPADA,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "KEDAR PRADHAN": {
+      "company": "Sandha Global IT",
+      "designation": "HELPER",
+      "phone": "7978899087",
+      "blood_group": "B+ve",
+      "address": "JARMAL,SALEPALI,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "DILLIP KUMAR PRADHAN": {
+      "company": "Sandha Global IT",
+      "designation": "HELPER",
+      "phone": "8249151616",
+      "blood_group": "O+VE",
+      "address": "DENGIBHADI,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "ABINASH SAMAL": {
+      "company": "Sandha Global IT",
+      "designation": "HELPER",
+      "phone": "7978343141",
+      "blood_group": "O+VE",
+      "address": "ELECTRY COLONY,JAIL ROAD,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "AJIT KUMAR NAIK": {
+      "company": "Sandha Global IT",
+      "designation": "PSS OPERATOR",
+      "phone": "9439807832",
+      "blood_group": "B+ve",
+      "address": "TALPATIA,JHARSUGUDA",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "SUNIL SAHOO": {
+      "company": "Sandha Global IT",
+      "designation": "PSS OPERATOR",
+      "phone": "9337801393",
+      "blood_group": "O+VE",
+      "address": "ELECTRY COLONY,JAIL ROAD,SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    },
+    "PRADEEP KERKETTA": {
+      "company": "Sandha Global IT",
+      "designation": "PSS OPERATOR",
+      "phone": "7381198598",
+      "blood_group": "O+VE",
+      "address": "SIMDEGA,(KUBAPADA) SUNDARGARH",
+      "generated_at": "2025-10-23T22:34:16.475187"
+    }
+  },
+  "generation_history": [
+    {
+      "timestamp": "2025-10-23T22:34:16.475187",
+      "action": "Bulk Generation",
+      "count": 18,
+      "format": "professional",
+      "grid": "3x3 (9 per page)"
+    }
+  ]
+}
